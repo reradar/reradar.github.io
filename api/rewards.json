@@ -44,5 +44,14 @@
       { "cardId": 3, "categories": ["Gas & EV Charging", "Public Transit", "Select Live Entertainment", "United Way"] },
       { "cardId": 4, "categories": ["Gas Stations", "Home Improvement Stores"] }
     ]
+  },
+  {
+    "startDateInt": 20261001,
+    "items": [
+      { "cardId": 1, "categories": ["Restaurants", "Entertainment", "Utilities"] },
+      { "cardId": 2, "categories": ["Dining", "Grocery Stores", "American Red Cross"] },
+      { "cardId": 3, "categories": ["Dining", "Grocery Stores", "American Red Cross"] },
+      { "cardId": 4, "categories": ["Citi Travel", "Restaurants"] }
+    ]
   }
 ]
