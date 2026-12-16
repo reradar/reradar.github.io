@@ -53,5 +53,14 @@
       { "cardId": 3, "categories": ["Dining", "Grocery Stores", "American Red Cross"] },
       { "cardId": 4, "categories": ["Citi Travel", "Restaurants"] }
     ]
+  },
+  {
+    "startDateInt": 20270101,
+    "items": [
+      { "cardId": 1, "categories": ["Grocery Stores", "Home Improvement Stores", "Department Stores"] },
+      { "cardId": 2, "categories": ["Grocery Stores", "Top Streaming Services"] },
+      { "cardId": 3, "categories": ["Grocery Stores", "Top Streaming Services"] },
+      { "cardId": 4, "categories": ["Amazon.com", "Select Streaming Services"] }
+    ]
   }
 ]
